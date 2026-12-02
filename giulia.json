@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1796167814,
+    "files": [
+      {
+        "filename": "PenguinOS-celerity-20261201-gms-giulia.zip",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:4888:230038,payload.bin:4888:3191802274,payload_properties.txt:3191807220:156,apex_info.pb:2297:1509,care_map.pb:3853:988,metadata:69:689,metadata.pb:826:1423",
+        "sha256": "9b366661e0d950d47d64f217d2b9c925a6d7ffdf08966a2e2410aaf52c4e5c51",
+        "size": 3191810377,
+        "url": "https://sourceforge.net/projects/penguinos/files/giulia/PenguinOS-celerity-20261201-gms-giulia.zip/download"
+      }
+    ],
+    "type": "stable",
+    "version": "celerity"
+  }
+]
