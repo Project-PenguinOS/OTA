@@ -1,0 +1,22 @@
+{
+  "title": "What's new in PenguinOS 17.0.3",
+  "hello_subtitle": "Celerity for OnePlus 13R",
+  "highlights": [
+    {
+      "title": "Bumped to Celerity 17.0.3",
+      "summary": "Updated to PenguinOS Celerity 17.0.3"
+    },
+    {
+      "title": "OnePlus Parts",
+      "summary": "Introducing OnePlus Parts (HBM, Antiflicker, Alert Slider customizations, sunlight boost, AOD brightness customizations, FastCharge)"
+    },
+    {
+      "title": "ConsumerIR",
+      "summary": "Added missing ConsumerIR"
+    },
+    {
+      "title": "SELinux fixes",
+      "summary": "Fixed some SELinux denials"
+    }
+  ]
+}
