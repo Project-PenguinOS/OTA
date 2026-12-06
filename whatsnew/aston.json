@@ -1,0 +1,70 @@
+{
+  "title": "What's new in PenguinOS 17.03",
+  "hello_subtitle": "Celerity for OnePlus 12R",
+  "highlights": [
+    {
+      "title": "Dolby Atmos, built from scratch",
+      "summary": "The stock Dolby Atmos stack with its own settings app, profiles and equaliser, tuned for the 12R speakers"
+    },
+    {
+      "title": "OnePlus Camera, built from scratch",
+      "summary": "The stock OnePlus Camera app working on PenguinOS with its own processing"
+    },
+    {
+      "title": "Fingerprint",
+      "summary": "Fixed UDFPS bugs"
+    },
+    {
+      "title": "Location",
+      "summary": "Stock GNSS and GPS stack"
+    },
+    {
+      "title": "Widevine L1",
+      "summary": "Widevine L1"
+    },
+    {
+      "title": "Redesigned Dialer",
+      "summary": "A cleaner Dialer with Liquid Glass bars, a one-handed keypad and optional swipe to call"
+    },
+    {
+      "title": "Lunaris Bar",
+      "summary": "A second Dynamic Island style"
+    },
+    {
+      "title": "Lunaris Quick Settings",
+      "summary": "A new Quick Settings style"
+    },
+    {
+      "title": "Dynamic Island media",
+      "summary": "Redesigned media controls with ColorOS glass cards and seek bar styles"
+    },
+    {
+      "title": "Themed icons",
+      "summary": "Colour presets, also in the status bar and notifications"
+    },
+    {
+      "title": "Google Cross-Device Services",
+      "summary": "Cross-Device Services support"
+    },
+    {
+      "title": "Smoother shade",
+      "summary": "Smoother shade, including the COS shade, with lighter blur rendering and boosted scene transitions"
+    },
+    {
+      "title": "Memory allocator",
+      "summary": "jemalloc by default with a Scudo fallback, SIMD memset and faster maths routines"
+    },
+    {
+      "title": "ART and graphics",
+      "summary": "JIT tuning, speed profile compilation for large apps, window manager and SurfaceFlinger tuning"
+    },
+    {
+      "title": "Audio and Bluetooth fixes",
+      "summary": "Global audio effects are no longer suspended when an app turns on its own effect; AVRCP timeouts and reconnects fixed"
+    },
+    {
+      "title": "CLO LA.QSSI.17.0.r1-13000",
+      "summary": "Merged the latest CLO release"
+    }
+  ]
+}
