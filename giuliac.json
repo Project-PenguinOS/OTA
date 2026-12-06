@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1796247057,
+    "datetime": 1796580898,
     "files": [
       {
-        "filename": "PenguinOS-celerity-20261202-gms-giuliac.zip",
+        "filename": "PenguinOS-celerity-20261206-gms-giuliac.zip",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4930:201542,payload.bin:4930:2800671907,payload_properties.txt:2800676895:156,apex_info.pb:2319:1509,care_map.pb:3875:1008,metadata:69:690,metadata.pb:827:1444",
-        "sha256": "8df137b3552fbf137cfdf84b9c58b6e5bfade6b39b0679a4896b0ffda750be76",
-        "size": 2800680052,
-        "url": "https://sourceforge.net/projects/penguinos/files/giuliac/PenguinOS-celerity-20261202-gms-giuliac.zip/download"
+        "ota_property_files": "payload_metadata.bin:4930:176471,payload.bin:4930:2389062088,payload_properties.txt:2389067076:156,apex_info.pb:2319:1509,care_map.pb:3875:1008,metadata:69:690,metadata.pb:827:1444",
+        "sha256": "e473b933bf5d349127543f9d886d06befb8f09f72effdd638aaf87a46a3b050c",
+        "size": 2389070233,
+        "url": "https://sourceforge.net/projects/penguinos/files/giuliac/17.03/PenguinOS-celerity-20261206-gms-giuliac.zip/download"
       }
     ],
     "type": "stable",

@@ -1,0 +1,30 @@
+{
+  "title": "What's new in PenguinOS 17.0.3",
+  "hello_subtitle": "Celerity for OnePlus Ace 5",
+  "highlights": [
+    {
+      "title": "6.6.139 kernel",
+      "summary": "Rebased to Android 15 6.6.139 kernel built with Clang 22, BBRv3, FQ qdisc, ZSTD -O3, and scheduler/storage/wakeup optimizations"
+    },
+    {
+      "title": "GameBar & Bypass Charging",
+      "summary": "Added GameBar overlay and per-app Bypass Charging in OnePlus Settings"
+    },
+    {
+      "title": "Kernel Manager & Charging Speed",
+      "summary": "Added Kernel Manager and a 3-mode Charging Speed setting with a Quick Settings tile"
+    },
+    {
+      "title": "Audio fixes",
+      "summary": "Switched back to the stock Oplus audio HAL with AOSP volume curves and speaker protection enabled, fixing low volume and audio bugs"
+    },
+    {
+      "title": "Aperture fixes",
+      "summary": "Fixed Aperture camera issues when switching modes in HDR"
+    },
+    {
+      "title": "Blob cleanup",
+      "summary": "Dropped unused OplusCamera APS, AIBoost/AIFrame, ACDB, legacy firmware, and debug blobs"
+    }
+  ]
+}
