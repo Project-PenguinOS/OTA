@@ -21,6 +21,14 @@
     {
       "title": "Aperture fixes",
       "summary": "Fixed Aperture camera issues when switching modes in HDR"
+    },
+    {
+      "title": "Blob cleanup",
+      "summary": "Dropped unused OplusCamera APS, AIBoost/AIFrame, ACDB, legacy firmware, and debug blobs"
+    },
+    {
+      "title": "eSIM fix",
+      "summary": "Fixed eSIM reading at first boot"
     }
   ]
 }
