@@ -1,17 +1,17 @@
 [
   {
-    "datetime": 1796197528,
+    "datetime": 1796959109,
     "files": [
       {
-        "filename": "PenguinOS-celerity-20261202-gms-dodge-user-signed.zip",
+        "filename": "PenguinOS-17.1-20261211-0318-gms-dodge.zip",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:5762:341824,payload.bin:5762:5175326302,payload_properties.txt:5175332122:156,apex_info.pb:2403:1508,care_map.pb:3958:1737,metadata:69:704,metadata.pb:841:1514",
-        "sha256": "2ea3ed548373150dc237b74d036a6510577d1928d4d16c9b11bb24aaf69d59c4",
-        "size": 5175335297,
-        "url": "https://sourceforge.net/projects/penguinos/files/dodge/17.03/PenguinOS-celerity-20261202-gms-dodge-user-signed.zip/download"
+        "ota_property_files": "payload_metadata.bin:5764:341993,payload.bin:5764:5178688436,payload_properties.txt:5178694258:156,apex_info.pb:2405:1508,care_map.pb:3960:1737,metadata:69:704,metadata.pb:841:1516",
+        "sha256": "06a3201d0dbb5f2f87862763305a43f538abc0d4a3405a3f07f24590eeddc1c6",
+        "size": 5178697433,
+        "url": "https://sourceforge.net/projects/penguinos/files/dodge/17.1/20261211/PenguinOS-17.1-20261211-0318-gms-dodge.zip/download"
       }
     ],
     "type": "official",
-    "version": "celerity"
+    "version": "17.1"
   }
 ]
