@@ -1,94 +1,201 @@
 {
-  "title": "What's new in PenguinOS 17.03",
+  "title": "What's new in PenguinOS 17.1",
   "hello_subtitle": "Celerity for OnePlus 13",
   "highlights": [
     {
-      "title": "Voice isolation for calls",
-      "summary": "Cuts background noise so the other side hears only your voice"
+      "title": "Redesigned device settings",
+      "summary": "Like PenguinLaboratory, with Liquid Glass"
     },
     {
-      "title": "6.12.97 kernel",
-      "summary": "Updated kernel"
+      "title": "Auto brightness customisation",
+      "summary": "Tune how it reacts, steadier in dim light, smoother small changes"
     },
     {
-      "title": "Rust based HALs",
-      "summary": "Rust based power, thermal, ALS and IR HALs"
+      "title": "Kernel manager",
+      "summary": "Built into device settings"
     },
     {
-      "title": "Dolby Atmos rebuilt",
-      "summary": "Rebuilt on the AIDL audio stack, with redesigned settings with tiles; dialogue enhancer, volume leveler, headphone virtualizer, bass and treble; OnePlus earbud tunings, a Voice profile and a 20-band equaliser"
+      "title": "Audio",
+      "summary": "Audio effects tile, OnePlus 12 Dolby speaker tuning, spatialize stereo audio, Clear Speaker"
     },
     {
-      "title": "Dolby spatial audio",
-      "summary": "A spatial audio switch, using Dolby's own spatializer"
+      "title": "Reverse wireless charging",
+      "summary": "Plus pocket mode, USB OTG switch and display saturation control"
     },
     {
-      "title": "O-Reality",
-      "summary": "Works again after switching it off or to Dolby"
+      "title": "Liquid Glass customization",
+      "summary": "Shade, notifications, QS glass and per-app switches"
     },
     {
-      "title": "O-Haptics",
-      "summary": "O-Haptics from OxygenOS"
+      "title": "Penguin island",
+      "summary": "New fluid motion, adjustable width, always black"
     },
     {
-      "title": "eSIM",
-      "summary": "The eSIM issue is fixed"
+      "title": "Lock screen",
+      "summary": "Blurred clock and date, now bar for notifications, new unlock effects"
     },
     {
-      "title": "Auto-brightness",
-      "summary": "Reworked on the FusionLight sensor: reacts within about a second, steadier in the dark and under flickering light, brighter faster in daylight"
+      "title": "Penguin Control Centre",
+      "summary": "Media page, large slider popups and data usage on tiles"
     },
     {
-      "title": "OxygenOS 16 firmware",
-      "summary": "OxygenOS 16 based firmware, so CN users will not face issues"
+      "title": "Android 17 QPR2 backports",
+      "summary": "New animations and smoother lock screen transitions"
     },
     {
-      "title": "Latest COS17 vendor",
-      "summary": "Vendor blobs based on the latest COS17"
+      "title": "Fixes",
+      "summary": "Echo in VoIP calls, low latency audio, AOD gestures and the CN OTA assert"
     },
     {
-      "title": "Google Cross-Device Services",
-      "summary": "Cross-Device Services support"
+      "title": "December security patch",
+      "summary": "Merged CLO LA.QSSI.17.0.r1-13400"
+    }
+  ],
+  "sections": [
+    {
+      "title": "PenguinOS 17.1 for OnePlus 13",
+      "items": [
+        "Device settings redesigned like PenguinLaboratory, with Liquid Glass",
+        "Auto brightness customisation: tune how it reacts, steadier in dim light, smoother small changes",
+        "Kernel manager",
+        "USB OTG switch and QS tile",
+        "Display saturation control and QS tile",
+        "Clearer wording in device settings",
+        "Clear Speaker",
+        "Touch, pocket, battery and sharing options",
+        "Audio effects tile: Dolby profile, output and O-Reality sound effect",
+        "OnePlus 12 Dolby speaker tuning",
+        "Spatialize stereo audio switch",
+        "Reverse wireless charging",
+        "Pocket mode"
+      ]
     },
     {
-      "title": "Lunaris Bar",
-      "summary": "A second Dynamic Island style"
+      "title": "Fixes",
+      "items": [
+        "Fixed echo in VoIP calls",
+        "Fixed low latency audio in some apps",
+        "AOD gestures pulse the display again",
+        "CN devices can flash using penguin recovery. OTA assert is fixed now."
+      ]
     },
     {
-      "title": "Lunaris Quick Settings",
-      "summary": "A new Quick Settings style"
+      "title": "Highlights",
+      "items": [
+        "Liquid Glass customization",
+        "Penguin island: new fluid motion, adjustable width, always black",
+        "Option to blur Lockscreen clock and date",
+        "Option to use nowbar for lockscreen notifications instead of AOSP pill",
+        "Penguin QS panel improvements - More ios styled pages",
+        "Improved Network speed indicator",
+        "Android 17 QPR2 backports",
+        "New About Penguin OS page",
+        "December security patch, merged CLO LA.QSSI.17.0.r1-13400"
+      ]
     },
     {
-      "title": "Dynamic Island media",
-      "summary": "Redesigned media controls with ColorOS glass cards and seek bar styles"
+      "title": "Penguin Control Centre",
+      "items": [
+        "Media page with a bigger player similar to iOS",
+        "Long press the brightness or volume slider for a large popup panel similar to iOS",
+        "Data usage in the connectivity folder and on Wi-Fi and mobile data tiles",
+        "Settings button next to the power button",
+        "Compact corner panel on tablets",
+        "A seventh row in the Control Centre"
+      ]
     },
     {
-      "title": "Themed icons",
-      "summary": "Colour presets, also in the status bar and notifications"
+      "title": "Dynamic Island",
+      "items": [
+        "Penguin island: Fluid motion: cards grow out of the island and fold back in similar to iOS",
+        "Penguin island: width can be adjusted"
+      ]
     },
     {
-      "title": "Lock screen media player styles",
-      "summary": "New styles for the lock screen media player"
+      "title": "Lock screen and AOD",
+      "items": [
+        "Option to blur lockscreen date, weather and time",
+        "Pixel style dynamic clock option",
+        "Now bar: notifications can minimize into it instead of the aosp lock screen pill",
+        "Now bar on the always-on display while music plays and for new notifications",
+        "Now bar sits above the fingerprint icon on phones with a low sensor",
+        "Water and watercolor unlock effects, ripple unlock with glow styles",
+        "New fingerprint animation: water ripple",
+        "Fingerprint icon can show with lift to check phone",
+        "Better depth wallpaper",
+        "12 hour time on the Oppo clock is supported now"
+      ]
     },
     {
-      "title": "Smoother shade",
-      "summary": "Smoother shade, including the COS shade, with lighter blur rendering and boosted scene transitions"
+      "title": "Status bar and notifications",
+      "items": [
+        "Network speed indicator with OxygenOS layout",
+        "ColorOS style notification and statusbar icons"
+      ]
     },
     {
-      "title": "Memory allocator",
-      "summary": "jemalloc by default with a Scudo fallback, SIMD memset and faster maths routines"
+      "title": "Liquid Glass and PenguinLaboratory",
+      "items": [
+        "Liquid Glass switch for the shade",
+        "Notification look options and a blur strength slider",
+        "QS glass options with live previews",
+        "Per-app Liquid Glass switches",
+        "Glass tab bars improvements (beta)",
+        "Blur strength now applies to every window blur, the launcher follows it too",
+        "Screen off animation choice: Iris, Desaturate, Shutter and Blackhole",
+        "Package installer styles",
+        "Scroll customization"
+      ]
     },
     {
-      "title": "ART and graphics",
-      "summary": "JIT tuning, speed profile compilation for large apps, window manager and SurfaceFlinger tuning"
+      "title": "Apps",
+      "items": [
+        "Package installer redesign: new styles, XAPK, APKM and APKS bundles, option to delete the APK after installing",
+        "Launcher: recents layout styles",
+        "Launcher: lock apps in recents so Clear all keeps them",
+        "Settings: floating search pill",
+        "Wallpapers: Setting lockscreen and homescreen wallpapers simplified with 2 options in wallpaper & style",
+        "Updater: what's new shows the full changelog"
+      ]
     },
     {
-      "title": "Audio and Bluetooth fixes",
-      "summary": "Global audio effects are no longer suspended when an app turns on its own effect; AVRCP timeouts and reconnects fixed"
+      "title": "Android 17 QPR2 backports",
+      "items": [
+        "New app launch, dialog and shared element animations",
+        "Smoother lock screen, AOD and unlock transitions",
+        "Lower blur cost on the lock screen and in SurfaceFlinger",
+        "QPR2 feature flags turned on"
+      ]
     },
     {
-      "title": "CLO LA.QSSI.17.0.r1-13000",
-      "summary": "Merged the latest CLO release"
+      "title": "Bug fixes",
+      "items": [
+        "Large lock screen clock no longer runs into notifications, date stays below it",
+        "Turning off centred notification icons now moves the lock screen pill to the left",
+        "Fixed SystemUI crashes with album art clock colours and while changing settings",
+        "Updater no longer crashes when install is tapped twice on a local update",
+        "No more doubled signal bars in the expanded shade",
+        "Shade no longer bounces when opened, sideways swipes on cards no longer switch panel",
+        "Notifications sit in a centred column in the landscape shade",
+        "Internet tile stays when you add it without resetting",
+        "Heads up posted just before the screen turns off now times out properly",
+        "Screen-off fingerprint unlock no longer flashes black or shows old AOD content",
+        "Lock screen clock and other plugins recover after an update",
+        "Launcher: fast scroller follows the drawer page with alphabetical order, drawer settles after a cancelled back swipe, Overview takes over the app after a swipe, clear all button is centred",
+        "App volume rows stay while the volume panel is open",
+        "Memory stats fixed in apps that read them from the kernel"
+      ]
+    },
+    {
+      "title": "Under the hood",
+      "items": [
+        "December 2026 security patch",
+        "Merged CLO LA.QSSI.17.0.r1-13400",
+        "GMS from the December Pixel release",
+        "Many memory leak and performance fixes from AOSP QPR2",
+        "Duck RKP: better retry handling, status shown in Settings",
+        "Improved custom rom hide"
+      ]
     }
   ]
 }
