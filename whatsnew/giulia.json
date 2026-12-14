@@ -3,36 +3,28 @@
   "hello_subtitle": "Celerity for OnePlus 13R & Ace 5",
   "highlights": [
     {
-      "title": "Celerity 17.1 & Unified Build",
-      "summary": "Updated to Celerity 17.1 and unified OnePlus 13R and Ace 5 builds"
+      "title": "Rust PowerHAL (Laminar)",
+      "summary": "Switched to Rust PowerHAL (Laminar) and fixed stale GPU boost floors, perf hint handling, and cpufreq scaling permissions"
     },
     {
-      "title": "Kernel & Power",
-      "summary": "Enabled RCU_LAZY, power-efficient workqueues, wakelock GC, BBRv3, and ZSTD ZRAM; updated CPU capacities from Coremark and fixed qseecom freezer handling"
+      "title": "USB Deep Sleep Fix",
+      "summary": "Fixed the stuck USB wakelock (dwc3-msm wakeup IRQ / runtime-PM bug) that was blocking deep sleep"
     },
     {
-      "title": "Scheduler & Backports",
-      "summary": "Backported upstream Linux and ACK scheduler, tick/nohz, workqueue, FUSE, and runtime PM optimizations"
+      "title": "VoWiFi & IWLAN Fix",
+      "summary": "Fixed VoWiFi / IWLAN ePDG packets getting dropped by sch_fq (under BBRv3), fixing WiFi_Error03 and long IWLAN_PROXY_WL holds"
     },
     {
-      "title": "Battery & Tuning",
-      "summary": "Tuned WALT, Wi-Fi idle power, UFS/GPU/LTPO idle timers, lmkd zram, and app launch boosts; dropped interaction boosts and kept dex2oat off the prime core"
+      "title": "Kernel & HAL Stability Fixes",
+      "summary": "Fixed memory leaks, runtime-PM imbalances, and busy-loops across kernel, UFS, GPU, video, camera, audio, Wi-Fi, thermal HAL, and UDFPS sensor HAL"
     },
     {
-      "title": "Debug & Log Cleanup",
-      "summary": "Disabled kernel debugging, EDL defaults, debug modules, block iostats, and IMS QXDM logging; cleaned up display, fingerprint, and touchpanel log spam"
+      "title": "Thermal & Suspend Fixes",
+      "summary": "Fixed CPU temperature reading (using cpuss-0), alarmtimer/timerfd suspend edge cases, and disabled unused SSC diagnostics"
     },
     {
-      "title": "Display & Fingerprint",
-      "summary": "Added LTPO in kernel and DeviceSettings; fixed AntiFlicker, HTPR up to 360Hz, and Screen-Off UDFPS"
-    },
-    {
-      "title": "SIM & Network",
-      "summary": "Fixed physical SIM2 slot with eSIM support in DeviceSettings and updated apns.conf from AOSP"
-    },
-    {
-      "title": "Tree & SELinux Cleanup",
-      "summary": "Dropped unused blobs and 6.1 init nodes and fixed remaining SELinux noise"
+      "title": "Display & LTPO Updates",
+      "summary": "Updated display/LTPO ARR setup and fixed 1 Hz refresh-rate overlay reporting"
     }
   ]
 }
